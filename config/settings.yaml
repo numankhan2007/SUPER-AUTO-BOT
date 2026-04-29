@@ -1,0 +1,61 @@
+# ── SUPER-AUTO-BOT Settings ──
+
+bot:
+  name: "Shadow System"
+  version: "1.0.0"
+
+  # How often to check for new messages (in seconds)
+  # Lower = faster response but higher ban risk
+  # Recommended: 5-15 seconds
+  poll_interval: 8
+
+  # Maximum messages to process per poll cycle
+  max_messages_per_cycle: 5
+
+  # How long to wait before responding (looks more human)
+  # Random delay between min and max seconds
+  response_delay_min: 1.5
+  response_delay_max: 4.0
+
+rate_limiting:
+  # Max messages the bot can SEND per hour
+  max_messages_per_hour: 30
+
+  # Max messages the bot can SEND per day
+  max_messages_per_day: 200
+
+  # Cooldown between bot responses (seconds)
+  cooldown_between_responses: 10
+
+  # Sleep hours — bot goes quiet to mimic human patterns
+  sleep_start_hour: 2
+  sleep_end_hour: 6
+
+anti_ban:
+  # Mimic human typing speed (characters per second)
+  typing_speed: 5
+
+  # Show "typing..." indicator before sending
+  show_typing_indicator: true
+
+  # Random variance in poll interval (±seconds)
+  poll_jitter: 3
+
+  # Maximum consecutive responses without a break
+  max_consecutive_responses: 5
+  break_after_consecutive: 30
+
+gemini:
+  model: "gemini-2.0-flash"
+  max_tokens: 500
+  temperature: 0.8
+
+image:
+  provider: "pollinations"
+  width: 1024
+  height: 1024
+  model: "flux"
+
+welcome:
+  enabled: true
+  delay: 3

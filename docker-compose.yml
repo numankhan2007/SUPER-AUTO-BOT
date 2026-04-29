@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  superbot:
+    build: .
+    container_name: super-auto-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config
+      - ./logs:/app/logs
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
